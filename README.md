@@ -20,7 +20,7 @@ project-template/
 
 ### Local Development
 
-1. Install dependencies:
+1. Install needed dependencies:
 ```bash
 pip install -r requirements.txt
 ```
